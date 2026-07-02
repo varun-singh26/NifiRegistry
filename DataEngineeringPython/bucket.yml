@@ -1,6 +1,6 @@
 flows:
-  a70ae687-e82e-4a4f-9ff5-d63f54960453: {ver: 4, file: Save_Issues_in_Elasticsearch.snapshot,
-    comments: removed processor 2, author: anonymous, created: 1783006889150, flowName: Save
+  a70ae687-e82e-4a4f-9ff5-d63f54960453: {ver: 5, file: Save_Issues_in_Elasticsearch.snapshot,
+    comments: added processor 2, author: anonymous, created: 1783007352213, flowName: Save
       Issues in Elasticsearch, flowDesc: ''}
 layoutVer: 1
 bucketId: b7d9f9e8-0bcf-4cbb-82d2-006ac9b5482f
